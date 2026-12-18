@@ -9,7 +9,7 @@ namespace DanyaMod
         {
             for (int i = 0; i < 100; i++)
             {
-                Logger.LogInfo("Danya SosiHuy LOOOL");
+                Logger.LogInfo("даня ты пес ебаный ХЭЫАВХЭЖАВЫХЖЭЫАВХЖЭ");
             }
         }
     }
